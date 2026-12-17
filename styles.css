@@ -1,0 +1,316 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:whitesmoke;
+    width:100%;
+}
+
+header {
+    display:flex;
+    position:sticky;
+    top:0;
+    justify-content: space-between;
+    align-items: center;
+    padding:0 16px;
+    height:60px;
+    border-bottom:1px solid #333;
+    background-color:white;
+}
+
+header h1 {
+    font-size:1.2rem;
+    font-family: "Manrope", sans-serif;
+    font-weight:400;
+}
+
+header h1 a {
+    color:black;
+}
+
+header a {
+    text-decoration: none;
+}
+
+.nav-button {
+    display:flex;
+    position:relative;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:center;
+    width:30px;
+    height:30px;
+    padding:5px 0;
+    background-color:white;
+    cursor:pointer;
+    border:none;
+    z-index: 100;
+
+}
+.nav-button span {
+    display:block;
+    width:100%;
+    height:1.5px;
+    background-color:black;
+    border-radius:1rem;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-button.active span:nth-child(1) {
+    transform: translateY(9.25px) rotate(45deg);
+}
+.nav-button.active span:nth-child(2) {
+    opacity: 0;
+}
+.nav-button.active span:nth-child(3) {
+    transform: translateY(-9.25px) rotate(-45deg);
+}
+
+.nav-open {
+    display:none;
+}
+
+.nav-open.is-visible {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    position:absolute;
+    top:0;
+    right:0;
+    width:100%;
+    padding:70px 0 10px;
+    background-color: rgba(255, 255, 255, 0.8); 
+    border-bottom:1px solid #333;
+}
+
+.nav-open.is-visible li {
+    width:80%;
+    list-style: none;
+    text-align: center;
+    border-bottom:1px solid #333;
+    margin-bottom:1.2rem;
+    font-size:1.2rem;
+}
+
+.nav-open.is-visible li a {
+    color:black;
+}
+
+
+.top {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    width:100%;
+    height:auto;
+    padding:60px 0;
+
+}
+
+.top img {
+    width:240px;
+    height:240px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius:999px;
+    border:1px solid #333;
+    margin-bottom:1rem;
+}
+
+.top h1 {
+    font-size:2rem;
+    font-family: "Manrope", sans-serif;
+    font-weight:400;
+
+}
+.top h2 {
+    font-size:1rem;
+    font-weight:400;
+    font-family: "Manrope", sans-serif;
+    color:black;
+}
+.top h3 {
+    font-size:1rem;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+    padding:30px 60px 0;
+}
+
+#Bio {
+    padding:20px 0;
+    margin:0 16px;
+}
+#Bio h1{
+    font-size:2rem;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+    border-bottom:2px solid #333;
+}
+.About-box {
+    padding:10px 0;
+}
+.About-box h2 {
+    font-size:1.4rem;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+    border-bottom:1px solid #333;
+    margin-right:200px;
+}
+.About-contents {
+    display:flex;
+    padding:10px ;
+}
+.About-contents img {
+    width:28px;
+    height:28px;
+    border-radius:999px;
+}
+.About-contents-more {
+    margin-left:10px;
+}
+.About-contents-more a {
+    text-decoration: none;
+    color:black;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+}
+.About-contents-more h3 {
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+}
+
+.About-contents-more p {
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+    font-size:0.9rem;
+}
+.explanation {
+    padding-top:8px;
+}
+
+#Projects {
+    padding:10px 0;
+    margin:0 16px;
+    min-height:300px;
+}
+#Projects h1 {
+    font-size:2rem;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+    border-bottom:2px solid #333;
+}
+#Projects p {
+    margin:10px 0;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+}
+
+#contact {
+    padding:10px 0;
+    margin:0 16px;
+    min-height:300px;
+
+}
+#contact h1 {
+    font-size:2rem;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+    border-bottom:2px solid #333;
+}
+#contact p {
+    margin:10px 0;
+    font-family:"Space Grotesk",sans-serif;
+    font-weight:300;
+}
+
+.SNS {
+    display:flex;
+}
+
+.SNS p {
+    padding-right:20px;
+}
+
+
+@media screen and (min-width: 960px) {
+*{
+    font-size:20px;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+header {
+    position: relative;
+    height: 60px;
+    min-height:0;
+    z-index: 10;
+}
+
+.nav-button{
+    display:none;
+}
+.nav-open{
+    display:flex;
+    align-items: center;
+    list-style: none;
+}
+.nav-open li {
+    margin-right:2rem;
+  
+}
+.nav-open li a {
+    color:black;
+}
+
+.body {
+    display: grid;
+    grid-template-rows: 60px minmax(0, 1fr);
+    height: 100dvh;
+    overflow: hidden;
+}
+
+.main {
+    flex:1;
+    min-height: 0;
+    display:grid;
+    grid-template-columns: 40% 60%;
+    grid-template-rows:minmax(0, 1fr);
+    grid-template-areas: "profile content";
+    overflow: hidden;
+}
+
+.right-content {
+    grid-area: content;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    overscroll-behavior: contain;
+    overflow-y: auto;
+}
+
+.top {
+        grid-area: profile;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px;
+        height:100vh;
+        min-height: 0;
+        border-right:1px solid #333;
+        overflow: hidden;
+}
+.top h3 {
+    padding:40px 0 0;
+}
+
+.Home {
+    display:none;
+}
+
+}
